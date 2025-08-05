@@ -1,3 +1,18 @@
+# === SolaceDex Project Specific ===
+# SQLite DB file (Render persistent disk)
+fortune_data.db
+/data/fortune_data.db
+
+# Secrets
+.env
+
+# Ignore systemd or bash logs (just in case)
+*.log
+*.pid
+
+# Ignore __pycache__ in any subdir (already handled but ensure it's recursive)
+**/__pycache__/
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[cod]
