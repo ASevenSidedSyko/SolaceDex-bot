@@ -233,9 +233,9 @@ fortunes = [
 # Abastian's Test Server ID: 1401588029344321749, 1401612432350380184, 1401612544094765218- Don't need this for anything, just for reference in the event you may want to test it privately
 # SOURCE text channel → list of DESTINATION announcement channels
 channel_map = {
-    1132492394256932905: [???Destination Channel Here], # Alpha: source → destination
-    1396187069071622184: [???Destination Channel Here], # Swarm: source → destination
-    898301505113825340: [???Destination Channel Here], # Pheno: source → destination
+    1401693773683097652: [1401588029344321749], # Alpha: source → destination
+    1400946940492906497: [1401612432350380184], # Swarm: source → destination
+    1400947007605969017: [1401612544094765218], # Pheno: source → destination
 }
 
 # Expiry Task
